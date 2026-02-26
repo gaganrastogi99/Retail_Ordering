@@ -1,0 +1,5 @@
+{
+  "name": "retail-ordering-frontend",
+  "private": true,
+  "scripts": { "dev": "vite" }
+}
